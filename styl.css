@@ -1,0 +1,9 @@
+* {font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;}
+header, nav, footer {background-color: #FF8F00; padding: 10px; text-align: center;}
+#left, #right {width: 50%; height: 400px;}
+#left {background-color: #FFF8E1;}
+#right {background-color: #FFECB3;}
+a {color: #FFECB3; margin: 70px; font-size: 180%; text-decoration: none;}
+a:hover {color: white; text-decoration: underline;}
+img {position: fixed; left: 100px; top: 500px; z-index: 9999;}
+main {display: flex;}
